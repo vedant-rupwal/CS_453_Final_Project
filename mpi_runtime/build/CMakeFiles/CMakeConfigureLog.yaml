@@ -1,0 +1,3211 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.11.2+c078802d4 for .NET Framework
+      Build started 4/19/2026 9:22:25 PM.
+      
+      Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\4.3.1\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\4.3.1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\4.3.1\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:01.50
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/4.3.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/Microsoft MPI/Bin/lld-link.com"
+      - "C:/Program Files/Microsoft MPI/Bin/lld-link.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/MATLAB/R2025a/bin/lld-link.com"
+      - "C:/Program Files/MATLAB/R2025a/bin/lld-link.exe"
+      - "C:/Program Files/MATLAB/R2025a/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files (x86)/sbt/bin/lld-link.com"
+      - "C:/Program Files (x86)/sbt/bin/lld-link.exe"
+      - "C:/Program Files (x86)/sbt/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/lld-link.com"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/lld-link.exe"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/lld-link"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/vedan/.dotnet/tools/lld-link.com"
+      - "C:/Users/vedan/.dotnet/tools/lld-link.exe"
+      - "C:/Users/vedan/.dotnet/tools/lld-link"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/lld-link.com"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/lld-link.exe"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/lld-link"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/mt"
+      - "C:/Program Files/Microsoft MPI/Bin/mt.com"
+      - "C:/Program Files/Microsoft MPI/Bin/mt.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/MATLAB/R2025a/bin/mt.com"
+      - "C:/Program Files/MATLAB/R2025a/bin/mt.exe"
+      - "C:/Program Files/MATLAB/R2025a/bin/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Program Files (x86)/sbt/bin/mt.com"
+      - "C:/Program Files (x86)/sbt/bin/mt.exe"
+      - "C:/Program Files (x86)/sbt/bin/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/mt.com"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/mt.exe"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/mt"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/mt.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/mt.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/mt"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/mt.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/mt.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/mt"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/vedan/.dotnet/tools/mt.com"
+      - "C:/Users/vedan/.dotnet/tools/mt.exe"
+      - "C:/Users/vedan/.dotnet/tools/mt"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/mt.com"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/mt.exe"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/mt"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/mt.com"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/mt.exe"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.11.2+c078802d4 for .NET Framework
+      Build started 4/19/2026 9:22:27 PM.
+      
+      Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\4.3.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\4.3.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\4.3.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:01.49
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/4.3.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/Microsoft MPI/Bin/lld-link.com"
+      - "C:/Program Files/Microsoft MPI/Bin/lld-link.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/MATLAB/R2025a/bin/lld-link.com"
+      - "C:/Program Files/MATLAB/R2025a/bin/lld-link.exe"
+      - "C:/Program Files/MATLAB/R2025a/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files (x86)/sbt/bin/lld-link.com"
+      - "C:/Program Files (x86)/sbt/bin/lld-link.exe"
+      - "C:/Program Files (x86)/sbt/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/lld-link.com"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/lld-link.exe"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/lld-link"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/vedan/.dotnet/tools/lld-link.com"
+      - "C:/Users/vedan/.dotnet/tools/lld-link.exe"
+      - "C:/Users/vedan/.dotnet/tools/lld-link"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/lld-link.com"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/lld-link.exe"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/lld-link"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:592 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:565 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+    searched_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/rc.com"
+      - "C:/Program Files/Microsoft MPI/Bin/rc.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/rc"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/MATLAB/R2025a/bin/rc.com"
+      - "C:/Program Files/MATLAB/R2025a/bin/rc.exe"
+      - "C:/Program Files/MATLAB/R2025a/bin/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Program Files (x86)/sbt/bin/rc.com"
+      - "C:/Program Files (x86)/sbt/bin/rc.exe"
+      - "C:/Program Files (x86)/sbt/bin/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/rc.com"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/rc.exe"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/rc"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/rc.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/rc.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/rc"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/rc.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/rc.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/rc"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/vedan/.dotnet/tools/rc.com"
+      - "C:/Users/vedan/.dotnet/tools/rc.exe"
+      - "C:/Users/vedan/.dotnet/tools/rc"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/rc.com"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/rc.exe"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/rc"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/rc.com"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/rc.exe"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/rc.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/rc.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/rc"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/rc.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/rc.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/rc"
+      - "C:/Program Files (x86)/NetGameSim_MPI/rc.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/rc.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ibfs19"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ibfs19"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ibfs19'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_01943.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 9:22:29 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ibfs19\\cmTC_01943.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ibfs19\\Debug\\".
+          Creating directory "cmTC_01943.dir\\Debug\\cmTC_01943.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_01943.dir\\Debug\\cmTC_01943.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_01943.dir\\Debug\\cmTC_01943.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_01943.dir\\Debug\\\\" /Fd"cmTC_01943.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_01943.dir\\Debug\\\\" /Fd"cmTC_01943.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ibfs19\\Debug\\cmTC_01943.exe" /INCREMENTAL /ILK:"cmTC_01943.dir\\Debug\\cmTC_01943.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ibfs19/Debug/cmTC_01943.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ibfs19/Debug/cmTC_01943.lib" /MACHINE:X64  /machine:x64 cmTC_01943.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_01943.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ibfs19\\Debug\\cmTC_01943.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_01943.dir\\Debug\\cmTC_01943.tlog\\unsuccessfulbuild".
+          Touching "cmTC_01943.dir\\Debug\\cmTC_01943.tlog\\cmTC_01943.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ibfs19\\cmTC_01943.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.21
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34120.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-vmrmm6"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-vmrmm6"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-vmrmm6'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_55dfc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 9:22:31 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vmrmm6\\cmTC_55dfc.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vmrmm6\\Debug\\".
+          Creating directory "cmTC_55dfc.dir\\Debug\\cmTC_55dfc.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_55dfc.dir\\Debug\\cmTC_55dfc.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_55dfc.dir\\Debug\\cmTC_55dfc.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_55dfc.dir\\Debug\\\\" /Fd"cmTC_55dfc.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_55dfc.dir\\Debug\\\\" /Fd"cmTC_55dfc.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vmrmm6\\Debug\\cmTC_55dfc.exe" /INCREMENTAL /ILK:"cmTC_55dfc.dir\\Debug\\cmTC_55dfc.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-vmrmm6/Debug/cmTC_55dfc.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-vmrmm6/Debug/cmTC_55dfc.lib" /MACHINE:X64  /machine:x64 cmTC_55dfc.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_55dfc.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vmrmm6\\Debug\\cmTC_55dfc.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_55dfc.dir\\Debug\\cmTC_55dfc.tlog\\unsuccessfulbuild".
+          Touching "cmTC_55dfc.dir\\Debug\\cmTC_55dfc.tlog\\cmTC_55dfc.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vmrmm6\\cmTC_55dfc.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.08
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34120.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindPkgConfig.cmake:517 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:431 (find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "program"
+    variable: "PKG_CONFIG_EXECUTABLE"
+    description: "pkg-config executable"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "pkg-config.bat"
+      - "pkg-config"
+      - "pkgconf"
+    candidate_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+    searched_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/pkg-config.bat.com"
+      - "C:/Program Files/Microsoft MPI/Bin/pkg-config.bat.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/pkg-config.bat"
+      - "C:/Program Files/Microsoft MPI/Bin/pkg-config.com"
+      - "C:/Program Files/Microsoft MPI/Bin/pkg-config.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/pkg-config"
+      - "C:/Program Files/Microsoft MPI/Bin/pkgconf.com"
+      - "C:/Program Files/Microsoft MPI/Bin/pkgconf.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/pkgconf"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkg-config.bat.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkg-config.bat"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkg-config.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkg-config.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkg-config"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkgconf.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkgconf.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/pkgconf"
+      - "C:/Windows/System32/pkg-config.bat.com"
+      - "C:/Windows/System32/pkg-config.bat.exe"
+      - "C:/Windows/System32/pkg-config.bat"
+      - "C:/Windows/System32/pkg-config.com"
+      - "C:/Windows/System32/pkg-config.exe"
+      - "C:/Windows/System32/pkg-config"
+      - "C:/Windows/System32/pkgconf.com"
+      - "C:/Windows/System32/pkgconf.exe"
+      - "C:/Windows/System32/pkgconf"
+      - "C:/Windows/pkg-config.bat.com"
+      - "C:/Windows/pkg-config.bat.exe"
+      - "C:/Windows/pkg-config.bat"
+      - "C:/Windows/pkg-config.com"
+      - "C:/Windows/pkg-config.exe"
+      - "C:/Windows/pkg-config"
+      - "C:/Windows/pkgconf.com"
+      - "C:/Windows/pkgconf.exe"
+      - "C:/Windows/pkgconf"
+      - "C:/Windows/System32/wbem/pkg-config.bat.com"
+      - "C:/Windows/System32/wbem/pkg-config.bat.exe"
+      - "C:/Windows/System32/wbem/pkg-config.bat"
+      - "C:/Windows/System32/wbem/pkg-config.com"
+      - "C:/Windows/System32/wbem/pkg-config.exe"
+      - "C:/Windows/System32/wbem/pkg-config"
+      - "C:/Windows/System32/wbem/pkgconf.com"
+      - "C:/Windows/System32/wbem/pkgconf.exe"
+      - "C:/Windows/System32/wbem/pkgconf"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkg-config.bat.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkg-config.bat.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkg-config.bat"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkg-config.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkg-config.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkg-config"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkgconf.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkgconf.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/pkgconf"
+      - "C:/Windows/System32/OpenSSH/pkg-config.bat.com"
+      - "C:/Windows/System32/OpenSSH/pkg-config.bat.exe"
+      - "C:/Windows/System32/OpenSSH/pkg-config.bat"
+      - "C:/Windows/System32/OpenSSH/pkg-config.com"
+      - "C:/Windows/System32/OpenSSH/pkg-config.exe"
+      - "C:/Windows/System32/OpenSSH/pkg-config"
+      - "C:/Windows/System32/OpenSSH/pkgconf.com"
+      - "C:/Windows/System32/OpenSSH/pkgconf.exe"
+      - "C:/Windows/System32/OpenSSH/pkgconf"
+      - "C:/Program Files/dotnet/pkg-config.bat.com"
+      - "C:/Program Files/dotnet/pkg-config.bat.exe"
+      - "C:/Program Files/dotnet/pkg-config.bat"
+      - "C:/Program Files/dotnet/pkg-config.com"
+      - "C:/Program Files/dotnet/pkg-config.exe"
+      - "C:/Program Files/dotnet/pkg-config"
+      - "C:/Program Files/dotnet/pkgconf.com"
+      - "C:/Program Files/dotnet/pkgconf.exe"
+      - "C:/Program Files/dotnet/pkgconf"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkg-config.bat.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkg-config.bat"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkg-config.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkg-config.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkg-config"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkgconf.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkgconf.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/pkgconf"
+      - "C:/Program Files/Git/cmd/pkg-config.bat.com"
+      - "C:/Program Files/Git/cmd/pkg-config.bat.exe"
+      - "C:/Program Files/Git/cmd/pkg-config.bat"
+      - "C:/Program Files/Git/cmd/pkg-config.com"
+      - "C:/Program Files/Git/cmd/pkg-config.exe"
+      - "C:/Program Files/Git/cmd/pkg-config"
+      - "C:/Program Files/Git/cmd/pkgconf.com"
+      - "C:/Program Files/Git/cmd/pkgconf.exe"
+      - "C:/Program Files/Git/cmd/pkgconf"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkg-config.bat.com"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkg-config.bat.exe"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkg-config.bat"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkg-config.com"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkg-config.exe"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkg-config"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkgconf.com"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkgconf.exe"
+      - "C:/Program Files/MATLAB/R2025a/bin/pkgconf"
+      - "C:/Program Files/nodejs/pkg-config.bat.com"
+      - "C:/Program Files/nodejs/pkg-config.bat.exe"
+      - "C:/Program Files/nodejs/pkg-config.bat"
+      - "C:/Program Files/nodejs/pkg-config.com"
+      - "C:/Program Files/nodejs/pkg-config.exe"
+      - "C:/Program Files/nodejs/pkg-config"
+      - "C:/Program Files/nodejs/pkgconf.com"
+      - "C:/Program Files/nodejs/pkgconf.exe"
+      - "C:/Program Files/nodejs/pkgconf"
+      - "C:/Program Files (x86)/sbt/bin/pkg-config.bat.com"
+      - "C:/Program Files (x86)/sbt/bin/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/sbt/bin/pkg-config.bat"
+      - "C:/Program Files (x86)/sbt/bin/pkg-config.com"
+      - "C:/Program Files (x86)/sbt/bin/pkg-config.exe"
+      - "C:/Program Files (x86)/sbt/bin/pkg-config"
+      - "C:/Program Files (x86)/sbt/bin/pkgconf.com"
+      - "C:/Program Files (x86)/sbt/bin/pkgconf.exe"
+      - "C:/Program Files (x86)/sbt/bin/pkgconf"
+      - "C:/Program Files/CMake/bin/pkg-config.bat.com"
+      - "C:/Program Files/CMake/bin/pkg-config.bat.exe"
+      - "C:/Program Files/CMake/bin/pkg-config.bat"
+      - "C:/Program Files/CMake/bin/pkg-config.com"
+      - "C:/Program Files/CMake/bin/pkg-config.exe"
+      - "C:/Program Files/CMake/bin/pkg-config"
+      - "C:/Program Files/CMake/bin/pkgconf.com"
+      - "C:/Program Files/CMake/bin/pkgconf.exe"
+      - "C:/Program Files/CMake/bin/pkgconf"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkg-config.bat.com"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkg-config.bat.exe"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkg-config.bat"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkg-config.com"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkg-config.exe"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkg-config"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkgconf.com"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkgconf.exe"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/pkgconf"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkg-config.bat.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkg-config.bat.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkg-config.bat"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkg-config.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkg-config.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkg-config"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkgconf.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkgconf.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/pkgconf"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkg-config.bat.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkg-config.bat.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkg-config.bat"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkg-config.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkg-config.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkg-config"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkgconf.com"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkgconf.exe"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/pkgconf"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkg-config.bat.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkg-config.bat.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkg-config.bat"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkg-config.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkg-config.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkg-config"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkgconf.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkgconf.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/pkgconf"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkg-config.bat.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkg-config.bat.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkg-config.bat"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkg-config.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkg-config.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkg-config"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkgconf.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkgconf.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/pkgconf"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkg-config.bat.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkg-config.bat.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkg-config.bat"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkg-config.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkg-config.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkg-config"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkgconf.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkgconf.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/pkgconf"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkg-config.bat.com"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkg-config.bat.exe"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkg-config.bat"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkg-config.com"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkg-config.exe"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkg-config"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkgconf.com"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkgconf.exe"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/pkgconf"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkg-config.bat.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkg-config.bat.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkg-config.bat"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkg-config.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkg-config.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkg-config"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkgconf.com"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkgconf.exe"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/pkgconf"
+      - "C:/Users/vedan/.dotnet/tools/pkg-config.bat.com"
+      - "C:/Users/vedan/.dotnet/tools/pkg-config.bat.exe"
+      - "C:/Users/vedan/.dotnet/tools/pkg-config.bat"
+      - "C:/Users/vedan/.dotnet/tools/pkg-config.com"
+      - "C:/Users/vedan/.dotnet/tools/pkg-config.exe"
+      - "C:/Users/vedan/.dotnet/tools/pkg-config"
+      - "C:/Users/vedan/.dotnet/tools/pkgconf.com"
+      - "C:/Users/vedan/.dotnet/tools/pkgconf.exe"
+      - "C:/Users/vedan/.dotnet/tools/pkgconf"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkg-config.bat.com"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkg-config.bat.exe"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkg-config.bat"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkg-config.com"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkg-config.exe"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkg-config"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkgconf.com"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkgconf.exe"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/pkgconf"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkg-config.bat.com"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkg-config.bat.exe"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkg-config.bat"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkg-config.com"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkg-config.exe"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkg-config"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkgconf.com"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkgconf.exe"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/pkgconf"
+      - "C:/Program Files/bin/pkg-config.bat.com"
+      - "C:/Program Files/bin/pkg-config.bat.exe"
+      - "C:/Program Files/bin/pkg-config.bat"
+      - "C:/Program Files/bin/pkg-config.com"
+      - "C:/Program Files/bin/pkg-config.exe"
+      - "C:/Program Files/bin/pkg-config"
+      - "C:/Program Files/bin/pkgconf.com"
+      - "C:/Program Files/bin/pkgconf.exe"
+      - "C:/Program Files/bin/pkgconf"
+      - "C:/Program Files/sbin/pkg-config.bat.com"
+      - "C:/Program Files/sbin/pkg-config.bat.exe"
+      - "C:/Program Files/sbin/pkg-config.bat"
+      - "C:/Program Files/sbin/pkg-config.com"
+      - "C:/Program Files/sbin/pkg-config.exe"
+      - "C:/Program Files/sbin/pkg-config"
+      - "C:/Program Files/sbin/pkgconf.com"
+      - "C:/Program Files/sbin/pkgconf.exe"
+      - "C:/Program Files/sbin/pkgconf"
+      - "C:/Program Files/pkg-config.bat.com"
+      - "C:/Program Files/pkg-config.bat.exe"
+      - "C:/Program Files/pkg-config.bat"
+      - "C:/Program Files/pkg-config.com"
+      - "C:/Program Files/pkg-config.exe"
+      - "C:/Program Files/pkg-config"
+      - "C:/Program Files/pkgconf.com"
+      - "C:/Program Files/pkgconf.exe"
+      - "C:/Program Files/pkgconf"
+      - "C:/Program Files (x86)/bin/pkg-config.bat.com"
+      - "C:/Program Files (x86)/bin/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/bin/pkg-config.bat"
+      - "C:/Program Files (x86)/bin/pkg-config.com"
+      - "C:/Program Files (x86)/bin/pkg-config.exe"
+      - "C:/Program Files (x86)/bin/pkg-config"
+      - "C:/Program Files (x86)/bin/pkgconf.com"
+      - "C:/Program Files (x86)/bin/pkgconf.exe"
+      - "C:/Program Files (x86)/bin/pkgconf"
+      - "C:/Program Files (x86)/sbin/pkg-config.bat.com"
+      - "C:/Program Files (x86)/sbin/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/sbin/pkg-config.bat"
+      - "C:/Program Files (x86)/sbin/pkg-config.com"
+      - "C:/Program Files (x86)/sbin/pkg-config.exe"
+      - "C:/Program Files (x86)/sbin/pkg-config"
+      - "C:/Program Files (x86)/sbin/pkgconf.com"
+      - "C:/Program Files (x86)/sbin/pkgconf.exe"
+      - "C:/Program Files (x86)/sbin/pkgconf"
+      - "C:/Program Files (x86)/pkg-config.bat.com"
+      - "C:/Program Files (x86)/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/pkg-config.bat"
+      - "C:/Program Files (x86)/pkg-config.com"
+      - "C:/Program Files (x86)/pkg-config.exe"
+      - "C:/Program Files (x86)/pkg-config"
+      - "C:/Program Files (x86)/pkgconf.com"
+      - "C:/Program Files (x86)/pkgconf.exe"
+      - "C:/Program Files (x86)/pkgconf"
+      - "C:/Program Files/CMake/bin/pkg-config.bat.com"
+      - "C:/Program Files/CMake/bin/pkg-config.bat.exe"
+      - "C:/Program Files/CMake/bin/pkg-config.bat"
+      - "C:/Program Files/CMake/bin/pkg-config.com"
+      - "C:/Program Files/CMake/bin/pkg-config.exe"
+      - "C:/Program Files/CMake/bin/pkg-config"
+      - "C:/Program Files/CMake/bin/pkgconf.com"
+      - "C:/Program Files/CMake/bin/pkgconf.exe"
+      - "C:/Program Files/CMake/bin/pkgconf"
+      - "C:/Program Files/CMake/sbin/pkg-config.bat.com"
+      - "C:/Program Files/CMake/sbin/pkg-config.bat.exe"
+      - "C:/Program Files/CMake/sbin/pkg-config.bat"
+      - "C:/Program Files/CMake/sbin/pkg-config.com"
+      - "C:/Program Files/CMake/sbin/pkg-config.exe"
+      - "C:/Program Files/CMake/sbin/pkg-config"
+      - "C:/Program Files/CMake/sbin/pkgconf.com"
+      - "C:/Program Files/CMake/sbin/pkgconf.exe"
+      - "C:/Program Files/CMake/sbin/pkgconf"
+      - "C:/Program Files/CMake/pkg-config.bat.com"
+      - "C:/Program Files/CMake/pkg-config.bat.exe"
+      - "C:/Program Files/CMake/pkg-config.bat"
+      - "C:/Program Files/CMake/pkg-config.com"
+      - "C:/Program Files/CMake/pkg-config.exe"
+      - "C:/Program Files/CMake/pkg-config"
+      - "C:/Program Files/CMake/pkgconf.com"
+      - "C:/Program Files/CMake/pkgconf.exe"
+      - "C:/Program Files/CMake/pkgconf"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkg-config.bat.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkg-config.bat"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkg-config.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkg-config.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkg-config"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkgconf.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkgconf.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/pkgconf"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkg-config.bat.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkg-config.bat"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkg-config.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkg-config.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkg-config"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkgconf.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkgconf.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/pkgconf"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkg-config.bat.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkg-config.bat.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkg-config.bat"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkg-config.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkg-config.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkg-config"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkgconf.com"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkgconf.exe"
+      - "C:/Program Files (x86)/NetGameSim_MPI/pkgconf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1535 (find_program)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "program"
+    variable: "MPIEXEC_EXECUTABLE"
+    description: "Executable for running MPI programs."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpiexec"
+      - "mpiexec.hydra"
+      - "mpiexec.mpd"
+      - "mpirun"
+      - "lamexec"
+      - "srun"
+    candidate_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/bin/"
+      - "C:/Program Files/Microsoft MPI/Bin/sbin/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/sbin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/bin/"
+      - "C:/Windows/System32/sbin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/bin/"
+      - "C:/Windows/sbin/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/bin/"
+      - "C:/Windows/System32/wbem/sbin/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/bin/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/sbin/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/bin/"
+      - "C:/Windows/System32/OpenSSH/sbin/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/bin/"
+      - "C:/Program Files/dotnet/sbin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/sbin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/bin/"
+      - "C:/Program Files/Git/cmd/sbin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/bin/"
+      - "C:/Program Files/MATLAB/R2025a/bin/sbin/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/bin/"
+      - "C:/Program Files/nodejs/sbin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/bin/"
+      - "C:/Program Files (x86)/sbt/bin/sbin/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/bin/"
+      - "C:/Program Files/CMake/bin/sbin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/sbin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/bin/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/sbin/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/bin/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/sbin/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/bin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/sbin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/bin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/sbin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/bin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/sbin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/bin/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/sbin/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/bin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/sbin/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/bin/"
+      - "C:/Users/vedan/.dotnet/tools/sbin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/bin/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/sbin/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/sbin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/bin/"
+      - "C:/Program Files/bin/sbin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/bin/"
+      - "C:/Program Files/sbin/sbin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/bin/"
+      - "C:/Program Files (x86)/bin/sbin/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/bin/"
+      - "C:/Program Files (x86)/sbin/sbin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/bin/"
+      - "C:/Program Files/CMake/bin/sbin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/bin/"
+      - "C:/Program Files/CMake/sbin/sbin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+    searched_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/bin/mpiexec.com"
+      - "C:/Program Files/Microsoft MPI/Bin/bin/mpiexec.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/bin/mpiexec"
+      - "C:/Program Files/Microsoft MPI/Bin/sbin/mpiexec.com"
+      - "C:/Program Files/Microsoft MPI/Bin/sbin/mpiexec.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/sbin/mpiexec"
+      - "C:/Program Files/Microsoft MPI/Bin/mpiexec.com"
+    found: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1686 (find_program)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "program"
+    variable: "MPI_C_COMPILER"
+    description: "MPI compiler for C"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpicl.bat"
+      - "mpicc"
+      - "mpcc"
+      - "mpicc_r"
+      - "mpcc_r"
+      - "mpicc.bat"
+    candidate_directories:
+      - "C:/Program Files/Microsoft MPI/bin/"
+      - "C:/Program Files/Microsoft MPI/sbin/"
+      - "C:/Program Files/Microsoft MPI/"
+    searched_directories:
+      - "C:/Program Files/Microsoft MPI/bin/mpicl.bat.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicl.bat.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicl.bat"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicl.bat.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicl.bat.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicl.bat"
+      - "C:/Program Files/Microsoft MPI/mpicl.bat.com"
+      - "C:/Program Files/Microsoft MPI/mpicl.bat.exe"
+      - "C:/Program Files/Microsoft MPI/mpicl.bat"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc"
+      - "C:/Program Files/Microsoft MPI/mpicc.com"
+      - "C:/Program Files/Microsoft MPI/mpicc.exe"
+      - "C:/Program Files/Microsoft MPI/mpicc"
+      - "C:/Program Files/Microsoft MPI/bin/mpcc.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpcc.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpcc"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcc.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcc.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcc"
+      - "C:/Program Files/Microsoft MPI/mpcc.com"
+      - "C:/Program Files/Microsoft MPI/mpcc.exe"
+      - "C:/Program Files/Microsoft MPI/mpcc"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc_r"
+      - "C:/Program Files/Microsoft MPI/mpicc_r.com"
+      - "C:/Program Files/Microsoft MPI/mpicc_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpicc_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpcc_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpcc_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpcc_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcc_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcc_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcc_r"
+      - "C:/Program Files/Microsoft MPI/mpcc_r.com"
+      - "C:/Program Files/Microsoft MPI/mpcc_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpcc_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc.bat.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc.bat.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicc.bat"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc.bat.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc.bat.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicc.bat"
+      - "C:/Program Files/Microsoft MPI/mpicc.bat.com"
+      - "C:/Program Files/Microsoft MPI/mpicc.bat.exe"
+      - "C:/Program Files/Microsoft MPI/mpicc.bat"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1099 (find_library)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1795 (_MPI_guess_settings)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "library"
+    variable: "MPI_msmpi_LIBRARY"
+    description: "Location of the msmpi library for Microsoft MPI"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "msmpi"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/lib/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/lib/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/lib/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/lib/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/"
+      - "/bin/"
+    found: "C:/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64/msmpi.lib"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/NetGameSim_MPI/bin"
+        - "C:/Program Files/CMake/bin"
+        - "/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1187 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1795 (_MPI_guess_settings)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "program"
+    variable: "MPIEXEC_EXECUTABLE"
+    description: "Executable for running MPI programs."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpiexec"
+    candidate_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+    searched_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/mpiexec.com"
+    found: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1329 (find_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1803 (_MPI_split_include_dirs)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "path"
+    variable: "MPI_C_HEADER_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpi.h"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft SDKs/MPI/Include/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/include/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/include/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/include/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/include/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+    found: "C:/Program Files (x86)/Microsoft SDKs/MPI/Include/"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1491 (_MPI_try_staged_settings)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1814 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:7 (find_package)"
+    description: "The MPI test test_mpi for C in mode normal"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7kjmk1"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7kjmk1"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_C_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7kjmk1'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_08ab2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 9:22:34 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7kjmk1\\cmTC_08ab2.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7kjmk1\\Debug\\".
+          Creating directory "cmTC_08ab2.dir\\Debug\\cmTC_08ab2.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_08ab2.dir\\Debug\\cmTC_08ab2.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_08ab2.dir\\Debug\\cmTC_08ab2.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_08ab2.dir\\Debug\\\\" /Fd"cmTC_08ab2.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7kjmk1\\test_mpi.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_08ab2.dir\\Debug\\\\" /Fd"cmTC_08ab2.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7kjmk1\\test_mpi.c"
+          test_mpi.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7kjmk1\\Debug\\cmTC_08ab2.exe" /INCREMENTAL /ILK:"cmTC_08ab2.dir\\Debug\\cmTC_08ab2.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7kjmk1/Debug/cmTC_08ab2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7kjmk1/Debug/cmTC_08ab2.lib" /MACHINE:X64  /machine:x64 cmTC_08ab2.dir\\Debug\\test_mpi.obj
+          cmTC_08ab2.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7kjmk1\\Debug\\cmTC_08ab2.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_08ab2.dir\\Debug\\cmTC_08ab2.tlog\\unsuccessfulbuild".
+          Touching "cmTC_08ab2.dir\\Debug\\cmTC_08ab2.tlog\\cmTC_08ab2.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7kjmk1\\cmTC_08ab2.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.13
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1686 (find_program)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "program"
+    variable: "MPI_CXX_COMPILER"
+    description: "MPI compiler for CXX"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpicl.bat"
+      - "mpicxx"
+      - "mpiCC"
+      - "mpcxx"
+      - "mpCC"
+      - "mpic++"
+      - "mpc++"
+      - "mpicxx_r"
+      - "mpiCC_r"
+      - "mpcxx_r"
+      - "mpCC_r"
+      - "mpic++_r"
+      - "mpc++_r"
+      - "mpicxx.bat"
+    candidate_directories:
+      - "C:/Program Files/Microsoft MPI/bin/"
+      - "C:/Program Files/Microsoft MPI/sbin/"
+      - "C:/Program Files/Microsoft MPI/"
+    searched_directories:
+      - "C:/Program Files/Microsoft MPI/bin/mpicl.bat.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicl.bat.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicl.bat"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicl.bat.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicl.bat.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicl.bat"
+      - "C:/Program Files/Microsoft MPI/mpicl.bat.com"
+      - "C:/Program Files/Microsoft MPI/mpicl.bat.exe"
+      - "C:/Program Files/Microsoft MPI/mpicl.bat"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx"
+      - "C:/Program Files/Microsoft MPI/mpicxx.com"
+      - "C:/Program Files/Microsoft MPI/mpicxx.exe"
+      - "C:/Program Files/Microsoft MPI/mpicxx"
+      - "C:/Program Files/Microsoft MPI/bin/mpiCC.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpiCC.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpiCC"
+      - "C:/Program Files/Microsoft MPI/sbin/mpiCC.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpiCC.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpiCC"
+      - "C:/Program Files/Microsoft MPI/mpiCC.com"
+      - "C:/Program Files/Microsoft MPI/mpiCC.exe"
+      - "C:/Program Files/Microsoft MPI/mpiCC"
+      - "C:/Program Files/Microsoft MPI/bin/mpcxx.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpcxx.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpcxx"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcxx.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcxx.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcxx"
+      - "C:/Program Files/Microsoft MPI/mpcxx.com"
+      - "C:/Program Files/Microsoft MPI/mpcxx.exe"
+      - "C:/Program Files/Microsoft MPI/mpcxx"
+      - "C:/Program Files/Microsoft MPI/bin/mpCC.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpCC.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpCC"
+      - "C:/Program Files/Microsoft MPI/sbin/mpCC.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpCC.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpCC"
+      - "C:/Program Files/Microsoft MPI/mpCC.com"
+      - "C:/Program Files/Microsoft MPI/mpCC.exe"
+      - "C:/Program Files/Microsoft MPI/mpCC"
+      - "C:/Program Files/Microsoft MPI/bin/mpic++.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpic++.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpic++"
+      - "C:/Program Files/Microsoft MPI/sbin/mpic++.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpic++.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpic++"
+      - "C:/Program Files/Microsoft MPI/mpic++.com"
+      - "C:/Program Files/Microsoft MPI/mpic++.exe"
+      - "C:/Program Files/Microsoft MPI/mpic++"
+      - "C:/Program Files/Microsoft MPI/bin/mpc++.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpc++.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpc++"
+      - "C:/Program Files/Microsoft MPI/sbin/mpc++.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpc++.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpc++"
+      - "C:/Program Files/Microsoft MPI/mpc++.com"
+      - "C:/Program Files/Microsoft MPI/mpc++.exe"
+      - "C:/Program Files/Microsoft MPI/mpc++"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx_r"
+      - "C:/Program Files/Microsoft MPI/mpicxx_r.com"
+      - "C:/Program Files/Microsoft MPI/mpicxx_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpicxx_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpiCC_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpiCC_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpiCC_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpiCC_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpiCC_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpiCC_r"
+      - "C:/Program Files/Microsoft MPI/mpiCC_r.com"
+      - "C:/Program Files/Microsoft MPI/mpiCC_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpiCC_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpcxx_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpcxx_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpcxx_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcxx_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcxx_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpcxx_r"
+      - "C:/Program Files/Microsoft MPI/mpcxx_r.com"
+      - "C:/Program Files/Microsoft MPI/mpcxx_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpcxx_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpCC_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpCC_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpCC_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpCC_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpCC_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpCC_r"
+      - "C:/Program Files/Microsoft MPI/mpCC_r.com"
+      - "C:/Program Files/Microsoft MPI/mpCC_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpCC_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpic++_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpic++_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpic++_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpic++_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpic++_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpic++_r"
+      - "C:/Program Files/Microsoft MPI/mpic++_r.com"
+      - "C:/Program Files/Microsoft MPI/mpic++_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpic++_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpc++_r.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpc++_r.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpc++_r"
+      - "C:/Program Files/Microsoft MPI/sbin/mpc++_r.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpc++_r.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpc++_r"
+      - "C:/Program Files/Microsoft MPI/mpc++_r.com"
+      - "C:/Program Files/Microsoft MPI/mpc++_r.exe"
+      - "C:/Program Files/Microsoft MPI/mpc++_r"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx.bat.com"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx.bat.exe"
+      - "C:/Program Files/Microsoft MPI/bin/mpicxx.bat"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx.bat.com"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx.bat.exe"
+      - "C:/Program Files/Microsoft MPI/sbin/mpicxx.bat"
+      - "C:/Program Files/Microsoft MPI/mpicxx.bat.com"
+      - "C:/Program Files/Microsoft MPI/mpicxx.bat.exe"
+      - "C:/Program Files/Microsoft MPI/mpicxx.bat"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1187 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1795 (_MPI_guess_settings)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "program"
+    variable: "MPIEXEC_EXECUTABLE"
+    description: "Executable for running MPI programs."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpiexec"
+    candidate_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/bin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/sbin/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+    searched_directories:
+      - "C:/Program Files/Microsoft MPI/Bin/mpiexec.com"
+    found: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1329 (find_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1803 (_MPI_split_include_dirs)"
+      - "CMakeLists.txt:7 (find_package)"
+    mode: "path"
+    variable: "MPI_CXX_HEADER_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mpi.h"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft SDKs/MPI/Include/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/MATLAB/R2025a/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files (x86)/sbt/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/vedan/Python/Schema/.venv/Scripts/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/vedan/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/vedan/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/vedan/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/vedan/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/vedan/.dotnet/tools/"
+      - "C:/Users/vedan/Python/SparkHacks 2025/flutter/bin/"
+      - "C:/Users/vedan/.vscode/extensions/ms-python.debugpy-2025.18.0/bundled/scripts/noConfigScripts/"
+      - "C:/Program Files/include/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/include/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/include/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/include/"
+      - "C:/Program Files (x86)/NetGameSim_MPI/"
+    found: "C:/Program Files (x86)/Microsoft SDKs/MPI/Include/"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files (x86)\\sbt\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\vedan\\Python\\Schema\\.venv\\Scripts"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\vedan\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\MATLAB\\R2025a\\bin"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\vedan\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\vedan\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\vedan\\.dotnet\\tools"
+        - "C:\\Users\\vedan\\Python\\SparkHacks 2025\\flutter\\bin"
+        - "c:\\Users\\vedan\\.vscode\\extensions\\ms-python.debugpy-2025.18.0\\bundled\\scripts\\noConfigScripts"
+        - "C:\\Program Files\\nodejs"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/NetGameSim_MPI"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/NetGameSim_MPI"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1491 (_MPI_try_staged_settings)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1814 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:7 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode normal"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-n65ush"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-n65ush"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-n65ush'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ea9fc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 9:22:37 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n65ush\\cmTC_ea9fc.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n65ush\\Debug\\".
+          Creating directory "cmTC_ea9fc.dir\\Debug\\cmTC_ea9fc.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_ea9fc.dir\\Debug\\cmTC_ea9fc.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_ea9fc.dir\\Debug\\cmTC_ea9fc.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_ea9fc.dir\\Debug\\\\" /Fd"cmTC_ea9fc.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n65ush\\test_mpi.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_ea9fc.dir\\Debug\\\\" /Fd"cmTC_ea9fc.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n65ush\\test_mpi.cpp"
+          test_mpi.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n65ush\\Debug\\cmTC_ea9fc.exe" /INCREMENTAL /ILK:"cmTC_ea9fc.dir\\Debug\\cmTC_ea9fc.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-n65ush/Debug/cmTC_ea9fc.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-n65ush/Debug/cmTC_ea9fc.lib" /MACHINE:X64  /machine:x64 cmTC_ea9fc.dir\\Debug\\test_mpi.obj
+          cmTC_ea9fc.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n65ush\\Debug\\cmTC_ea9fc.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_ea9fc.dir\\Debug\\cmTC_ea9fc.tlog\\unsuccessfulbuild".
+          Touching "cmTC_ea9fc.dir\\Debug\\cmTC_ea9fc.tlog\\cmTC_ea9fc.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n65ush\\cmTC_ea9fc.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.06
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1841 (_MPI_try_staged_settings)"
+      - "CMakeLists.txt:7 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode MPICXX"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-nbhjcw"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-nbhjcw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_MPICXX"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-nbhjcw'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_920f8.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 9:22:39 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nbhjcw\\cmTC_920f8.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nbhjcw\\Debug\\".
+          Creating directory "cmTC_920f8.dir\\Debug\\cmTC_920f8.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_920f8.dir\\Debug\\cmTC_920f8.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_920f8.dir\\Debug\\cmTC_920f8.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_920f8.dir\\Debug\\\\" /Fd"cmTC_920f8.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nbhjcw\\test_mpi.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_920f8.dir\\Debug\\\\" /Fd"cmTC_920f8.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nbhjcw\\test_mpi.cpp"
+          test_mpi.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nbhjcw\\Debug\\cmTC_920f8.exe" /INCREMENTAL /ILK:"cmTC_920f8.dir\\Debug\\cmTC_920f8.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-nbhjcw/Debug/cmTC_920f8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-nbhjcw/Debug/cmTC_920f8.lib" /MACHINE:X64  /machine:x64 cmTC_920f8.dir\\Debug\\test_mpi.obj
+          cmTC_920f8.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nbhjcw\\Debug\\cmTC_920f8.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_920f8.dir\\Debug\\cmTC_920f8.tlog\\unsuccessfulbuild".
+          Touching "cmTC_920f8.dir\\Debug\\cmTC_920f8.tlog\\cmTC_920f8.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nbhjcw\\cmTC_920f8.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.27
+        
+      exitCode: 0
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1491 (_MPI_try_staged_settings)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1814 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:5 (find_package)"
+    description: "The MPI test test_mpi for C in mode normal"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ma3h8b"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ma3h8b"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_C_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ma3h8b'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c92f3.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 10:14:15 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ma3h8b\\cmTC_c92f3.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ma3h8b\\Debug\\".
+          Creating directory "cmTC_c92f3.dir\\Debug\\cmTC_c92f3.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_c92f3.dir\\Debug\\cmTC_c92f3.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_c92f3.dir\\Debug\\cmTC_c92f3.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c92f3.dir\\Debug\\\\" /Fd"cmTC_c92f3.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ma3h8b\\test_mpi.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c92f3.dir\\Debug\\\\" /Fd"cmTC_c92f3.dir\\Debug\\vc143.pdb" /external:W0 /TC /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ma3h8b\\test_mpi.c"
+          test_mpi.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ma3h8b\\Debug\\cmTC_c92f3.exe" /INCREMENTAL /ILK:"cmTC_c92f3.dir\\Debug\\cmTC_c92f3.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ma3h8b/Debug/cmTC_c92f3.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-ma3h8b/Debug/cmTC_c92f3.lib" /MACHINE:X64  /machine:x64 cmTC_c92f3.dir\\Debug\\test_mpi.obj
+          cmTC_c92f3.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ma3h8b\\Debug\\cmTC_c92f3.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_c92f3.dir\\Debug\\cmTC_c92f3.tlog\\unsuccessfulbuild".
+          Touching "cmTC_c92f3.dir\\Debug\\cmTC_c92f3.tlog\\cmTC_c92f3.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ma3h8b\\cmTC_c92f3.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.30
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1491 (_MPI_try_staged_settings)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1814 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:5 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode normal"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7wkqa7"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7wkqa7"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7wkqa7'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ce3c5.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 10:14:18 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7wkqa7\\cmTC_ce3c5.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7wkqa7\\Debug\\".
+          Creating directory "cmTC_ce3c5.dir\\Debug\\cmTC_ce3c5.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_ce3c5.dir\\Debug\\cmTC_ce3c5.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_ce3c5.dir\\Debug\\cmTC_ce3c5.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_ce3c5.dir\\Debug\\\\" /Fd"cmTC_ce3c5.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7wkqa7\\test_mpi.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_ce3c5.dir\\Debug\\\\" /Fd"cmTC_ce3c5.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7wkqa7\\test_mpi.cpp"
+          test_mpi.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7wkqa7\\Debug\\cmTC_ce3c5.exe" /INCREMENTAL /ILK:"cmTC_ce3c5.dir\\Debug\\cmTC_ce3c5.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7wkqa7/Debug/cmTC_ce3c5.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-7wkqa7/Debug/cmTC_ce3c5.lib" /MACHINE:X64  /machine:x64 cmTC_ce3c5.dir\\Debug\\test_mpi.obj
+          cmTC_ce3c5.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7wkqa7\\Debug\\cmTC_ce3c5.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_ce3c5.dir\\Debug\\cmTC_ce3c5.tlog\\unsuccessfulbuild".
+          Touching "cmTC_ce3c5.dir\\Debug\\cmTC_ce3c5.tlog\\cmTC_ce3c5.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7wkqa7\\cmTC_ce3c5.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.07
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1841 (_MPI_try_staged_settings)"
+      - "CMakeLists.txt:5 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode MPICXX"
+    directories:
+      source: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-qdwbo6"
+      binary: "C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-qdwbo6"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_MPICXX"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-qdwbo6'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_b670e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.11.2+c078802d4 for .NET Framework
+        Build started 4/19/2026 10:14:19 PM.
+        
+        Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qdwbo6\\cmTC_b670e.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qdwbo6\\Debug\\".
+          Creating directory "cmTC_b670e.dir\\Debug\\cmTC_b670e.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_b670e.dir\\Debug\\cmTC_b670e.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_b670e.dir\\Debug\\cmTC_b670e.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_b670e.dir\\Debug\\\\" /Fd"cmTC_b670e.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qdwbo6\\test_mpi.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.41.34120 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_b670e.dir\\Debug\\\\" /Fd"cmTC_b670e.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qdwbo6\\test_mpi.cpp"
+          test_mpi.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qdwbo6\\Debug\\cmTC_b670e.exe" /INCREMENTAL /ILK:"cmTC_b670e.dir\\Debug\\cmTC_b670e.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-qdwbo6/Debug/cmTC_b670e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/CMakeScratch/TryCompile-qdwbo6/Debug/cmTC_b670e.lib" /MACHINE:X64  /machine:x64 cmTC_b670e.dir\\Debug\\test_mpi.obj
+          cmTC_b670e.vcxproj -> C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qdwbo6\\Debug\\cmTC_b670e.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_b670e.dir\\Debug\\cmTC_b670e.tlog\\unsuccessfulbuild".
+          Touching "cmTC_b670e.dir\\Debug\\cmTC_b670e.tlog\\cmTC_b670e.lastbuildstate".
+        Done Building Project "C:\\Users\\vedan\\Python\\CS_453_final_project\\mpi_runtime\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qdwbo6\\cmTC_b670e.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.09
+        
+      exitCode: 0
+...

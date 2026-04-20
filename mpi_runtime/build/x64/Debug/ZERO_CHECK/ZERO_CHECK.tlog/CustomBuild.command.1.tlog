@@ -1,0 +1,10 @@
+^C:\USERS\VEDAN\PYTHON\CS_453_FINAL_PROJECT\MPI_RUNTIME\BUILD\CMAKEFILES\2016BC614FD96544719E6051ACF22788\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/vedan/Python/CS_453_final_project/mpi_runtime -BC:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/NetGameSim_MPI.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

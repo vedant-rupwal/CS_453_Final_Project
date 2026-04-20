@@ -1,0 +1,3 @@
+C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/ngs_mpi.dir
+C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/vedan/Python/CS_453_final_project/mpi_runtime/build/CMakeFiles/ZERO_CHECK.dir
